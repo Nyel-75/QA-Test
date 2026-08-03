@@ -1,0 +1,325 @@
+Ticket Link:Ticket-078
+Ticket Status:✅Passed
+
+Test 1: Verify Internal Notes Section is Visible
+
+Scenario:
+
+Navigate to Messages.
+Open any active chat thread.
+View the Contact Details panel on the right-hand sidebar.
+
+Error Evidence:
+
+
+
+
+Expected Result:
+The INTERNAL NOTES (AGENT ONLY) section is displayed below the Contact Details with a text area and Save Notes button.
+
+Result:✅Passed
+
+Test 2: Verify User Can Enter Internal Notes
+
+Scenario:
+
+Navigate to Messages.
+Open an active chat thread.
+Click inside the Internal Notes text area.
+Enter a valid note.
+
+Expected Result: ✅Passed
+
+The text entered is displayed correctly in the Internal Notes field.
+
+Result: 
+
+Test 3: Verify Internal Notes Can Be Saved
+
+Scenario:
+
+Navigate to Messages.
+Open an active chat thread.
+Enter a note in the Internal Notes field.
+Click Save Notes.
+
+Expected Result:
+
+The note is saved successfully and a confirmation message is displayed (if applicable).
+
+Result: ✅Passed
+
+Test 4: Verify Saved Internal Notes Persist After Refresh
+
+Scenario:
+
+Save a note for a contact.
+Refresh the browser.
+Open the same chat thread again.
+
+Expected Result:
+
+The previously saved note is still displayed in the Internal Notes field.
+
+Result:✅Passed
+
+Test 5: Verify Existing Internal Notes Can Be Edited
+
+Scenario:
+
+Open a contact with an existing internal note.
+Modify the note content.
+Click Save Notes.
+
+Expected Result:
+
+The updated note is saved successfully and replaces the previous note.
+
+Result:✅Passed
+
+Test 6: Verify Internal Notes Can Be Cleared
+
+Scenario:
+
+Open a contact with an existing internal note.
+Delete all text from the Internal Notes field.
+Click Save Notes.
+
+Expected Result:
+
+The note is successfully cleared or the appropriate validation message is displayed if empty notes are not allowed.
+
+Result: ✅Passed
+
+Test 7: Verify Internal Notes are Unique Per Contact
+
+Scenario:
+
+Open Contact A and save an internal note.
+Switch to Contact B.
+View the Internal Notes field.
+
+Expected Result:
+
+Contact B does not display Contact A's note. Each contact has its own private internal notes.
+
+Result: ✅Passed
+
+Test 8: Verify Internal Notes are Not Displayed in Chat Conversation
+
+Scenario:
+
+Save an internal note for a contact.
+Review the conversation history.
+Send and receive chat messages.
+
+Expected Result:
+
+Internal notes remain private and are never displayed as chat messages or visible to the Viber customer.
+
+Result: ✅Passed
+
+Test 9: Verify Internal Notes Support Multiple Lines
+
+Scenario:
+
+Enter multiple lines of text in the Internal Notes field.
+Click Save Notes.
+
+Expected Result:
+
+The note is saved successfully with all line breaks preserved.
+
+Result: ✅Passed
+
+Test 10: Verify Internal Notes Support Long Text
+
+Scenario:
+
+Enter a long note into the Internal Notes field.
+Click Save Notes.
+
+Expected Result:
+
+The complete note is saved successfully without truncation, formatting issues, or UI problems (within the supported character limit).
+
+Result: ✅Passed
+
+
+Ticket Link: Ticket-079
+Ticket Status:✅Passed 
+
+Test 1: Verify Agent Replies Tab is Visible
+
+Scenario:
+
+Navigate to Logs.
+Open the Message Logs page.
+Observe the tabs located at the top-right corner.
+
+Expected Result:
+
+The Agent Replies tab is visible alongside the Delivery Logs and Inbound Replies tabs.
+
+Result: ✅Passed
+
+Test 2: Verify User Can Access the Agent Replies Tab
+
+Scenario:
+
+Navigate to Logs.
+Click the Agent Replies tab.
+
+Expected Result:
+
+The system navigates to the Agent Replies tab and displays the list of agent replies.
+
+Result:✅Passed
+
+Test 3: Verify Agent Replies are Displayed
+
+Scenario:
+
+Navigate to Logs > Agent Replies.
+Review the records displayed in the table.
+
+Expected Result:
+
+All agent reply logs are displayed with the appropriate details (e.g., Timestamp, Sender Name, Phone, Message, Status, and Bank Campaign).
+
+Result: ✅Passed
+
+Test 4: Verify Search Functionality in Agent Replies Tab
+
+Scenario:
+
+Navigate to Logs > Agent Replies.
+Enter a valid sender name, phone number, or message content in the search bar.
+
+Expected Result:
+
+The table displays only the agent reply records matching the search criteria.
+
+Result: ✅Passed
+
+Test 5: Verify Filters Work in Agent Replies Tab
+
+Scenario:
+
+Navigate to Logs > Agent Replies.
+Click Filters.
+Apply one or more available filters.
+
+
+Expected Result:
+
+The table displays only the records that match the selected filter criteria.
+
+Result: ✅Passed
+
+Test 6: Verify Refresh Button Updates Agent Replies
+
+Scenario:
+
+Navigate to Logs > Agent Replies.
+Click the Refresh button.
+
+Expected Result:
+
+The Agent Replies list refreshes successfully and displays the latest available records.
+
+Result: ✅Passed
+
+Test 7: Verify Export CSV in Agent Replies Tab
+
+Scenario:
+
+Navigate to Logs > Agent Replies.
+Click Export CSV.
+
+Expected Result:
+
+A CSV file containing the displayed agent reply records is successfully downloaded.
+
+Result: ✅Passed
+
+Test 8: Verify Agent Replies Tab Displays Correct Data Only
+
+Scenario:
+
+Navigate to Logs > Agent Replies.
+Compare the displayed records with the Delivery Logs and Inbound Replies tabs.
+
+Expected Result:
+
+Only agent reply records are displayed in the Agent Replies tab. Delivery logs and inbound replies are not shown.
+
+Result:✅Passed
+
+Test 9: Verify Agent Replies Tab Remains Selected After Refresh
+
+Scenario:
+
+Navigate to Logs > Agent Replies.
+Refresh the browser page.
+
+Expected Result:
+
+The Agent Replies tab remains selected, and its records are displayed after the page reloads.
+
+Result: ✅Passed
+
+Test 10: Verify Agent Replies Tab UI
+
+Scenario:
+
+Navigate to Logs.
+Observe the Agent Replies tab at the top-right corner.
+
+Expected Result:
+
+The Agent Replies tab is properly aligned with the other tabs, clearly labeled, clickable, and visually consistent with the application's UI design.
+
+Result: ✅Passed
+
+
+Ticket Status: https://spmadridlaw.sg.larksuite.com/record/IGPqrKwxEeCCblcZmZIld1bLgZc
+Ticket Status : Passed
+
+
+TC-0001
+ Module: Approvals Page > Admin Accounts
+ Status: ✅Fixed
+ Title: Verify Admin Cannot Modify Another Admin's Status
+ Description: Verify that an administrator cannot modify the approval status of another administrator account.
+ Expected Result: The status control for other administrator accounts is disabled and cannot be modified.
+  TC-0002
+ Module: Approvals Page > Admin Accounts
+ Status: ✅Fixed
+ Title: Verify Status Control Is Disabled for Administrator Accounts
+ Description: Verify that the status dropdown, toggle, or action button is disabled when viewing administrator accounts.
+ Expected Result: The status control is disabled for all administrator accounts, preventing any status changes.
+  TC-0003
+ Module: Approvals Page > Admin Accounts
+ Status: ✅Fixed
+ Title: Verify Non-Admin Accounts Can Still Be Modified
+ Description: Verify that the restriction applies only to administrator accounts and does not affect standard user accounts.
+ Expected Result: Standard user accounts can still have their approval status modified by an administrator, while administrator accounts remain non-editable.
+ Error Note:
+ Error Evidence:
+  TC-0004
+ Module: Approvals Page > Admin Accounts
+ Status: ✅Fixed
+ Title: Verify Administrator Status Cannot Be Changed Through Bulk Actions
+ Description: Verify that administrator accounts cannot have their status modified using bulk approval or bulk status update actions.
+ Expected Result: Administrator accounts are excluded from bulk status modifications or remain unchanged after the action.
+ Error Note:
+ Error Evidence:
+  TC-0005
+ Module: Approvals Page > Admin Accounts
+ Status: ✅Fixed
+ Title: Verify Administrator Status Remains Unchanged After Refresh
+ Description: Verify that administrator account statuses remain unchanged after attempting a modification and refreshing the page.
+ Expected Result: No status changes are applied to administrator accounts, and their original status remains intact after page refresh.
+ Error Note:
+ Error Evidence:
